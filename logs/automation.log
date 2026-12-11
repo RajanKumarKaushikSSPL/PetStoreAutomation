@@ -1,0 +1,140 @@
+16:15:05.016 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:42)oggger - *******Creating User*******
+16:15:12.135 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:48)oggger - *******User is created*******
+16:15:12.196 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:55)oggger - *******Reading User Info*******
+16:15:13.835 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:61)oggger - *******User Info is displayed*******
+16:15:13.855 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:68)oggger - *********Updating User**************
+16:15:16.295 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:84)oggger - *********User Updated**************
+16:15:16.313 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:91)oggger - *********Deleting User**************
+16:15:19.184 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:96)oggger - *********User Deleted**************
+16:16:10.755 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:42)oggger - *******Creating User*******
+16:16:17.893 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:48)oggger - *******User is created*******
+16:16:17.967 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:55)oggger - *******Reading User Info*******
+16:16:19.459 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:61)oggger - *******User Info is displayed*******
+16:16:19.491 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:68)oggger - *********Updating User**************
+16:16:22.661 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:84)oggger - *********User Updated**************
+16:16:22.681 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:91)oggger - *********Deleting User**************
+16:16:23.923 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:96)oggger - *********User Deleted**************
+16:31:27.698 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:42)oggger - *******Creating User*******
+16:31:34.796 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:48)oggger - *******User is created*******
+16:31:34.882 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:55)oggger - *******Reading User Info*******
+16:31:36.248 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:61)oggger - *******User Info is displayed*******
+16:31:36.272 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:68)oggger - *********Updating User**************
+16:31:39.042 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:84)oggger - *********User Updated**************
+16:31:39.057 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:91)oggger - *********Deleting User**************
+16:31:40.312 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:96)oggger - *********User Deleted**************
+16:34:49.015 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:42)oggger - *******Creating User*******
+16:34:56.392 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:48)oggger - *******User is created*******
+16:34:56.441 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:55)oggger - *******Reading User Info*******
+16:34:57.849 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:61)oggger - *******User Info is displayed*******
+16:34:57.870 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:68)oggger - *********Updating User**************
+16:35:00.534 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:84)oggger - *********User Updated**************
+16:35:00.555 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:91)oggger - *********Deleting User**************
+16:35:02.136 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:96)oggger - *********User Deleted**************
+17:03:08.550 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:42)oggger - *******Creating User*******
+17:03:15.825 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:48)oggger - *******User is created*******
+17:03:15.867 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:55)oggger - *******Reading User Info*******
+17:03:17.264 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:61)oggger - *******User Info is displayed*******
+17:03:17.284 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:68)oggger - *********Updating User**************
+17:03:20.283 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:84)oggger - *********User Updated**************
+17:03:20.304 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:91)oggger - *********Deleting User**************
+17:03:21.598 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:96)oggger - *********User Deleted**************
+17:05:28.399 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:42)oggger - *******Creating User*******
+17:05:35.825 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:48)oggger - *******User is created*******
+17:05:35.877 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:55)oggger - *******Reading User Info*******
+17:05:37.256 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:61)oggger - *******User Info is displayed*******
+17:05:37.275 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:68)oggger - *********Updating User**************
+17:05:39.766 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:84)oggger - *********User Updated**************
+17:05:39.783 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:91)oggger - *********Deleting User**************
+17:05:41.011 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:96)oggger - *********User Deleted**************
+17:05:44.534 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+17:05:46.022 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+17:05:46.033 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+17:05:47.320 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+17:05:47.337 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+17:05:50.052 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+17:05:50.286 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+17:05:51.648 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+17:05:51.663 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+17:05:53.046 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+17:05:53.058 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+17:05:54.478 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+12:13:12.735 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:43)oggger - *******Creating User*******
+12:13:20.529 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:49)oggger - *******User is created*******
+12:13:20.591 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:56)oggger - *******Reading User Info*******
+12:13:22.192 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:62)oggger - *******User Info is displayed*******
+12:13:22.215 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:69)oggger - *********Updating User**************
+12:13:25.077 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:85)oggger - *********User Updated**************
+12:13:25.097 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:92)oggger - *********Deleting User**************
+12:13:26.517 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:97)oggger - *********User Deleted**************
+12:13:29.985 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+12:13:31.465 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+12:13:31.488 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+12:13:32.891 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+12:13:32.903 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+12:13:34.922 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+12:13:35.256 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+12:13:36.613 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+12:13:36.629 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+12:13:37.845 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+12:13:37.878 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+12:13:39.227 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+12:53:07.083 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:43)oggger - *******Creating User*******
+12:53:14.611 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:49)oggger - *******User is created*******
+12:53:14.658 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:56)oggger - *******Reading User Info*******
+12:53:16.083 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:62)oggger - *******User Info is displayed*******
+12:53:16.091 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:69)oggger - *********Updating User**************
+12:53:18.851 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:85)oggger - *********User Updated**************
+12:53:18.858 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:92)oggger - *********Deleting User**************
+12:53:20.125 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:97)oggger - *********User Deleted**************
+12:53:23.096 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+12:53:24.424 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+12:53:24.431 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+12:53:25.757 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+12:53:25.765 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+12:53:26.999 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+12:53:27.363 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+12:53:28.828 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+12:53:28.834 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+12:53:30.103 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+12:53:30.107 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+12:53:31.364 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+13:12:33.241 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:43)oggger - *******Creating User*******
+13:12:40.473 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:49)oggger - *******User is created*******
+13:12:40.506 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:56)oggger - *******Reading User Info*******
+13:12:41.729 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:62)oggger - *******User Info is displayed*******
+13:12:41.739 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:69)oggger - *********Updating User**************
+13:12:44.462 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:85)oggger - *********User Updated**************
+13:12:44.472 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:92)oggger - *********Deleting User**************
+13:12:45.922 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:97)oggger - *********User Deleted**************
+13:12:48.986 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+13:12:50.286 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+13:12:50.292 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+13:12:51.662 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+13:12:51.668 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+13:12:52.889 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+13:12:53.154 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+13:12:54.381 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+13:12:54.386 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+13:12:55.696 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+13:12:55.701 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+13:12:56.934 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+13:28:18.954 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:43)oggger - *******Creating User*******
+13:28:28.365 [main] INFO  api.test.UserTests2.testPostUser(UserTests2.java:49)oggger - *******User is created*******
+13:28:28.408 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:56)oggger - *******Reading User Info*******
+13:28:29.946 [main] INFO  api.test.UserTests2.testGetUserByName(UserTests2.java:62)oggger - *******User Info is displayed*******
+13:28:29.969 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:69)oggger - *********Updating User**************
+13:28:32.746 [main] INFO  api.test.UserTests2.testUpdateUserByName(UserTests2.java:85)oggger - *********User Updated**************
+13:28:32.756 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:92)oggger - *********Deleting User**************
+13:28:34.411 [main] INFO  api.test.UserTests2.testDeleteUserByName(UserTests2.java:97)oggger - *********User Deleted**************
+13:28:37.348 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+13:28:38.688 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+13:28:38.695 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+13:28:40.035 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+13:28:40.043 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:21)oggger - *******Creating User DDT*******
+13:28:41.485 [main] INFO  api.test.DDTests.testPostuser(DDTests.java:36)oggger - *******Created User DDT*******
+13:28:41.756 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+13:28:43.074 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+13:28:43.077 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+13:28:44.483 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
+13:28:44.487 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:43)oggger - *********Deleting User DDT**************
+13:28:46.228 [main] INFO  api.test.DDTests.testDeleteUserByName(DDTests.java:48)oggger - *********Deleted User DDT**************
